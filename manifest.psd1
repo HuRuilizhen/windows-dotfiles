@@ -28,4 +28,9 @@
     Source = ".\vscode\settings.json"
     Target = "{APPDATA}\Code\User\settings.json"
   }
+
+  vscode_keybinding = @{
+    Source = ".\vscode\keybindings.json"
+    Target = "{APPDATA}\Code\User\keybindings.json"
+  }
 }
