@@ -22,5 +22,10 @@
     {
         "key": "ctrl+shift+-",
         "command": "workbench.action.navigateForward"
+    },
+    {
+        "key": "alt+g c",
+        "command": "workbench.view.scm",
+        "when": "workbench.scm.active && !gitlens:disabled && config.gitlens.keymap == 'chorded'"
     }
 ]
