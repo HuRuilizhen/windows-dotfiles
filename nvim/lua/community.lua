@@ -9,6 +9,9 @@ return {
   "AstroNvim/astrocommunity",
   { import = "astrocommunity.pack.lua" },
 
+  -- git
+  { import = "astrocommunity.git.diffview-nvim" },
+
   -- editing support
   { import = "astrocommunity.editing-support.conform-nvim" },
   { import = "astrocommunity.code-runner.conjure" },
